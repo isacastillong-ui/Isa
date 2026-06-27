@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<!-- saved from url=(0064)file:///Users/isabelcastillon/Downloads/marea_ig_post_canva.html -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>Marea · Instagram Post · Ultrasonido</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link href="./Marea · Instagram Post · Ultrasonido_files/css2" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #1a1a16;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }
+
+  #post {
+    width: 1080px;
+    height: 1080px;
+    background: #f7f4ef;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ── FRANJA SUPERIOR ── */
+  .top-bar {
+    background: #2c2c28;
+    padding: 52px 80px 44px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .top-eyebrow {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.22em;
+    color: #8a9e7e;
+    text-transform: uppercase;
+  }
+  .top-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 72px;
+    font-weight: 300;
+    color: #f7f4ef;
+    line-height: 1.05;
+  }
+  .top-title em {
+    font-style: italic;
+    color: #c8a97a;
+  }
+
+  /* ── ÁREA CENTRAL ── */
+  .mid-area {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+  }
+
+  /* columna izquierda — descripción */
+  .col-left {
+    background: #f7f4ef;
+    padding: 56px 56px 48px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-right: 0.5px solid #d4cfc8;
+  }
+
+  .desc-label {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    color: #8a9e7e;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }
+  .desc-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    font-weight: 300;
+    color: #2c2c28;
+    line-height: 1.45;
+    flex: 1;
+  }
+  .desc-text strong {
+    color: #8a9e7e;
+    font-weight: 400;
+  }
+
+  .wave-deco {
+    margin-top: 36px;
+  }
+
+  /* columna derecha — beneficios */
+  .col-right {
+    background: #2c2c28;
+    padding: 48px 64px 48px 52px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0;
+  }
+
+  .bene-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 0.5px solid rgba(194,207,186,0.12);
+  }
+  .bene-row:last-child { border-bottom: none; }
+
+  .bene-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #c8a97a;
+    margin-top: 8px;
+    flex-shrink: 0;
+  }
+
+  .bene-content {}
+  .bene-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: #f7f4ef;
+    line-height: 1.2;
+    margin-bottom: 4px;
+  }
+  .bene-title em { font-style: italic; color: #c8a97a; }
+  .bene-desc {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    color: rgba(194,207,186,0.7);
+    line-height: 1.55;
+  }
+
+  /* ── FRANJA INFERIOR ── */
+  .bottom-bar {
+    background: #8a9e7e;
+    padding: 26px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .bottom-marca {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 300;
+    color: #f7f4ef;
+    letter-spacing: 0.1em;
+  }
+  .bottom-contact {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    color: rgba(247,244,239,0.75);
+    text-align: right;
+    line-height: 1.6;
+    letter-spacing: 0.03em;
+  }
+  .bottom-handle {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    color: #e8d9c0;
+    letter-spacing: 0.06em;
+  }
+</style>
+</head>
+<body>
+<div id="post" data-document-role="page" data-label="Marea · Ultrasonido Terapéutico · Instagram Post">
+
+  <!-- TOP -->
+  <div class="top-bar">
+    <div class="top-eyebrow">Marea · Fisioterapia · Bienestar</div>
+    <div class="top-title">Ultrasonido<br><em>terapéutico</em></div>
+  </div>
+
+  <!-- MID -->
+  <div class="mid-area">
+
+    <div class="col-left">
+      <div>
+        <div class="desc-label">¿Qué es?</div>
+        <div class="desc-text">
+          Ondas sonoras de alta frecuencia que penetran <strong>hasta 5 cm</strong> bajo la piel para sanar tejidos desde adentro.<br><br>
+          No invasivo. Sin medicamento. Con evidencia clínica.
+        </div>
+      </div>
+      <div class="wave-deco">
+        <svg width="180" height="48" viewBox="0 0 180 48" fill="none">
+          <path d="M0 24 Q22.5 8 45 24 Q67.5 40 90 24 Q112.5 8 135 24 Q157.5 40 180 24" stroke="#8a9e7e" stroke-width="1.5" fill="none"></path>
+          <path d="M0 32 Q22.5 18 45 32 Q67.5 46 90 32 Q112.5 18 135 32 Q157.5 46 180 32" stroke="#c8a97a" stroke-width="1" fill="none" opacity="0.6"></path>
+        </svg>
+      </div>
+    </div>
+
+    <div class="col-right">
+      <div class="bene-row">
+        <div class="bene-dot"></div>
+        <div class="bene-content">
+          <div class="bene-title">Reduce la <em>inflamación</em> profunda</div>
+          <div class="bene-desc">Llega donde el masaje no puede alcanzar</div>
+        </div>
+      </div>
+      <div class="bene-row">
+        <div class="bene-dot"></div>
+        <div class="bene-content">
+          <div class="bene-title">Acelera la <em>cicatrización</em></div>
+          <div class="bene-desc">Estimula la regeneración celular local</div>
+        </div>
+      </div>
+      <div class="bene-row">
+        <div class="bene-dot"></div>
+        <div class="bene-content">
+          <div class="bene-title">Alivia el <em>dolor crónico</em></div>
+          <div class="bene-desc">Hombro, rodilla, lumbar y más</div>
+        </div>
+      </div>
+      <div class="bene-row">
+        <div class="bene-dot"></div>
+        <div class="bene-content">
+          <div class="bene-title">Libera <em>contracturas</em></div>
+          <div class="bene-desc">Efecto térmico sobre tejido conectivo</div>
+        </div>
+      </div>
+      <div class="bene-row">
+        <div class="bene-dot"></div>
+        <div class="bene-content">
+          <div class="bene-title">Recuperación <em>más rápida</em></div>
+          <div class="bene-desc">Combinado con ejercicio terapéutico</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="bottom-bar">
+    <div class="bottom-marca">Marea</div>
+    <div class="bottom-handle">@mareacastillon</div>
+    <div class="bottom-contact">55 6071 6496<br>Toluca · Metepec</div>
+  </div>
+
+</div>
+
+
+</body></html>
